@@ -1,7 +1,7 @@
 {
   "name": "recipe-scaler",
   "displayName": "Recipe Scaler",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Search, scale, import, and shop your Recipe Scaler recipes, and run cooking timers, from Claude.",
   "author": {
     "name": "Mikhail Ozornin",
